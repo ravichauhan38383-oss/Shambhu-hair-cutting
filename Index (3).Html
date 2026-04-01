@@ -1,0 +1,25 @@
+import React from "react"; import { motion } from "framer-motion";
+
+export default function SalonWebsite() { return ( <div className="bg-gray-950 text-white min-h-screen font-sans"> {/* Navbar */} <nav className="flex justify-between items-center p-6 bg-black shadow-lg"> <h1 className="text-2xl font-bold text-yellow-400">Shambhu Salon</h1> <ul className="flex gap-6"> <li className="hover:text-yellow-400 cursor-pointer">Home</li> <li className="hover:text-yellow-400 cursor-pointer">Services</li> <li className="hover:text-yellow-400 cursor-pointer">Pricing</li> <li className="hover:text-yellow-400 cursor-pointer">Contact</li> </ul> </nav>
+
+{/* Hero Section */}
+  <section className="h-[90vh] flex flex-col justify-center items-center text-center">
+    <motion.h2
+      initial={{ opacity: 0, y: 50 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 1 }}
+      className="text-5xl font-bold text-yellow-400"
+    >
+      Shambhu Hair Cutting Salon
+    </motion.h2>
+    <p className="mt-4 text-lg text-gray-300">
+      Professional Hair Styling | Modern Cuts | Premium Grooming
+    </p>
+    <button className="mt-6 px-6 py-3 bg-yellow-400 text-black rounded-xl font-semibold hover:scale-105 transition">
+      Book Appointment
+    </button>
+  </section>
+
+  {/* Services */}
+  <section className="p-10">
+    <h2 className="text-3
